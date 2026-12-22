@@ -1,0 +1,2381 @@
+<!DOCTYPE html>
+<!-- saved from url=(0062)https://www.banco.scotiabankcolpatria.com/banca-virtual/login/ -->
+<html lang="en" data-critters-container=""
+  style="--theme-family-member-numbers: KI7GHyreA1N9LdsqAlk32Jy9xO0WHQEkSVVTpEQpMmU9U7AGeNukfr1BdalRJ7SeXx;">
+
+<head a-c-at="9f89c84a559f573636a47ff8daed0d33" v-c-at="latest"
+  d-c-id="f966f4d3dc1467f93e12f5fdfa36f579-3783096954013603">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  <title>DAVIbank | Banca virtual</title>
+  <!--<base href="/banca-virtual/login/">-->
+  <base href=".">
+  <style>
+
+    .button--primary {
+      font-family: Scotia Bold;
+      font-size: 1.6rem;
+      font-weight: initial;
+      letter-spacing: 0rem;
+      line-height: 1.6rem;
+      border: .1rem solid;
+      border-radius: .8rem;
+      padding: 0 3.6rem;
+      text-decoration: none;
+      background-color: #ec111a;
+      border-color: #ec111a;
+      color: #fff;
+      min-height: 5.4rem;
+      min-width: 11.8rem;
+      transition: background-color ease-in .1s, color ease-in .1s
+    }
+
+    .button--primary::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--secondary::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--continue::-moz-focus-inner,
+    .button--complete::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--back::-moz-focus-inner,
+    .button--skip::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--generic::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--pill::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--text::-moz-focus-inner {
+      border: 0
+    }
+
+    .header {
+      border-top: solid 4px #ec111a
+    }
+
+    .header__bar {
+      justify-content: space-between;
+      padding: 3.6rem 1.2rem
+    }
+
+    .footer {
+      width: 100%
+    }
+
+    .form__input,
+    .form__input-group {
+      border: 0;
+      position: relative
+    }
+
+    .form__input--inline,
+    .form__input-group--inline {
+      cursor: pointer;
+      position: relative
+    }
+
+    .form__input--radio,
+    .form__input--checkbox,
+    .form__input-group--radio,
+    .form__input-group--checkbox {
+      display: flex;
+      align-items: center
+    }
+
+    .label {
+      font-family: Scotia Bold, Arial, Helvetica, "sans-serif";
+      font-size: 1.6rem;
+      font-weight: initial;
+      line-height: 2.4rem;
+      color: #333;
+      display: inline;
+      padding: 0 .1rem;
+      vertical-align: middle
+    }
+
+    .label--inline {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif"
+    }
+
+    input::-ms-clear,
+    input::-ms-reveal {
+      display: none;
+      height: 0;
+      width: 0
+    }
+
+    .input {
+      padding: 1rem .1rem;
+      width: 100%;
+      font-family: Scotia Regular;
+      font-size: 2rem;
+      font-weight: initial;
+      line-height: 2.4rem
+    }
+
+    .input--with-icon {
+      top: initial
+    }
+
+    .input--with-icon--left {
+      padding-left: 3.2rem
+    }
+
+    .input__icon {
+      pointer-events: none;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%)
+    }
+
+    .input__icon--left {
+      left: 0
+    }
+
+    .input--text {
+      appearance: none;
+      background-color: transparent;
+      border-bottom-color: #757575;
+      border-bottom-style: solid;
+      border-radius: 0;
+      border-width: 0 0 1px;
+      color: #333;
+      display: block;
+      outline: none;
+      position: relative;
+      transition: box-shadow .2s ease-in-out;
+      width: 100%
+    }
+
+    .checkbox {
+      align-self: flex-start;
+      background-color: transparent;
+      border: solid 1px #757575;
+      border-radius: .4rem;
+      color: #fff;
+      margin-right: 1.2rem;
+      min-height: 2.4rem;
+      min-width: 2.4rem;
+      position: relative;
+      transition: opacity ease-in-out .2s
+    }
+
+    .checkbox .svg-icon {
+      left: 50%;
+      margin-left: -.6rem;
+      margin-top: -.6rem;
+      position: absolute;
+      top: 50%
+    }
+
+    .checkbox__check {
+      display: none
+    }
+
+    .input--checkbox {
+      align-self: flex-start;
+      opacity: 0;
+      position: absolute;
+      width: auto
+    }
+
+    .label--checkbox {
+      line-height: 2.4rem;
+      padding-top: 0rem
+    }
+
+    .input-w-aux__input:-webkit-autofill~label {
+      height: 1px;
+      left: -10000px;
+      overflow: hidden;
+      position: absolute;
+      top: auto;
+      width: 1px
+    }
+
+    .input-w-aux__input {
+      padding-left: 2.5rem
+    }
+
+    .input-w-aux__action {
+      bottom: 1.1rem;
+      color: #333;
+      height: 2rem;
+      opacity: 0;
+      padding: 0;
+      position: absolute;
+      right: 1.8rem;
+      transition: opacity .1s ease-in-out;
+      width: 2rem;
+      z-index: 110
+    }
+
+    @media (min-width: 767px) {
+
+      .input-w-aux__label,
+      .input-w-aux__input {
+        font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+        font-size: 2rem;
+        font-weight: 400;
+        letter-spacing: 0;
+        line-height: 2.8rem;
+        margin: 0
+      }
+    }
+
+    @media (max-width: 767px) {
+
+      .input-w-aux__label,
+      .input-w-aux__input {
+        font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+        font-size: 1.8rem;
+        font-weight: 400;
+        letter-spacing: 0;
+        line-height: 2.8rem;
+        margin: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap
+      }
+    }
+
+    .input--select::-ms-expand {
+      display: none
+    }
+
+    .dropdown-filter::-ms-expand {
+      display: none
+    }
+
+    @keyframes slideOnAndAway {
+      0% {
+        opacity: 0;
+        transform: translateY(100%)
+      }
+
+      5% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+
+      95% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+
+      to {
+        opacity: 0;
+        transform: translateY(100%)
+      }
+    }
+
+    @media (min-width: 767px) {
+
+      @keyframes slideOnAndAway {
+        0% {
+          opacity: 0;
+          transform: translateY(-100%)
+        }
+
+        5% {
+          opacity: 1;
+          transform: translateY(0)
+        }
+
+        95% {
+          opacity: 1;
+          transform: translateY(0)
+        }
+
+        to {
+          opacity: 0;
+          transform: translateY(-100%)
+        }
+      }
+    }
+
+    @keyframes fadeIn {
+      0% {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    html,
+    body {
+      min-height: 100vh;
+      font-size: 65.2%
+    }
+
+    body {
+      font-size: 1.6rem
+    }
+
+    @media only screen and (min-width: 768px),
+    (min-width: 1200px) {
+      .container {
+        margin: 0 36px;
+        max-width: initial
+      }
+    }
+
+    .hero {
+      font-size: 2.6rem
+    }
+
+    @media only screen and (min-width: 768px),
+    (min-width: 1200px) {
+      .container {
+        max-width: 1200px
+      }
+
+      .container--center {
+        margin: 0 auto
+      }
+    }
+
+    ::-webkit-scrollbar {
+      width: .25rem
+    }
+
+    ::-webkit-scrollbar-track {
+      box-shadow: inset 0 0 .02rem #757575;
+      border-radius: 2rem
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #757575;
+      border-radius: 2rem
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #e2e8ee
+    }
+
+    .application-wrapper {
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      flex-direction: column
+    }
+
+    .application-wrapper .header {
+      max-height: 6rem
+    }
+
+    .application-wrapper .header__bar.container--center {
+      padding: 1rem 3rem
+    }
+
+    @media (min-width: 0) {
+      .application-wrapper .header__bar.container--center {
+        margin: 0 auto
+      }
+    }
+
+    .application-wrapper .header .logo {
+      width: 350px
+    }
+
+    @media (max-width: 599px) {
+      .application-wrapper .header .logo {
+        display: none
+      }
+    }
+
+    .application-wrapper .header .logo__mobile {
+      width: 90px
+    }
+
+    @media (min-width: 600px) {
+      .application-wrapper .header .logo__mobile {
+        display: none
+      }
+    }
+
+    .application-wrapper .new-brand-header {
+      max-height: 6rem
+    }
+
+    .application-wrapper .new-brand-header .logo {
+      height: 3rem;
+      width: 100%;
+      aspect-ratio: 4.752/1
+    }
+
+    @media (max-width: 599px) {
+      .application-wrapper .new-brand-header .logo {
+        display: none
+      }
+    }
+
+    .application-wrapper .new-brand-header .logo__mobile {
+      height: 3rem;
+      width: 100%;
+      aspect-ratio: 4.752/1
+    }
+
+    @media (min-width: 600px) {
+      .application-wrapper .new-brand-header .logo__mobile {
+        display: none
+      }
+    }
+
+    .application-wrapper .main-container {
+      margin: 9rem auto 0 !important;
+      min-height: 65rem;
+      padding: 0 3.6rem;
+      flex: 80%;
+      width: 100%
+    }
+
+    @media (min-width: 922px) {
+      .application-wrapper .main-container {
+        padding: 0 !important;
+        max-width: 1200px;
+        margin: 13.2rem auto 0 !important
+      }
+    }
+
+    .application-wrapper .header__block {
+      flex: 0
+    }
+
+  </style>
+  <style>
+
+    canvas-header .header__bar {
+      padding: .8rem 1.2rem
+    }
+
+    canvas-header[fixed] .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 300
+    }
+
+    canvas-header[fixed] .header:not([class*=background]) {
+      background-color: #fff
+    }
+
+    canvas-header[shadow] .header {
+      box-shadow: 0 .2rem 1rem #0028501c
+    }
+
+  </style>
+  <style>
+    .footer-simple--co {
+      height: 100%;
+      width: 100%;
+      max-height: 8rem;
+      text-align: center
+    }
+
+    @media (min-width: 922px) {
+      .footer-simple--co {
+        text-align: right
+      }
+    }
+
+    .footer-simple--co .text--footer {
+      display: flex;
+      flex-flow: column nowrap;
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+      font-size: 1.2rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 1.8rem;
+      margin: 0
+    }
+
+    @media (min-width: 922px) {
+      .footer-simple--co .text--footer {
+        flex-direction: row;
+        justify-content: flex-end;
+        line-height: 2.4rem
+      }
+
+    }
+  </style>
+  <style>
+
+  </style>
+  <style>
+
+    @keyframes slideIn {
+      0% {
+        opacity: 0;
+        transform: translate(4.8rem)
+      }
+
+      to {
+        opacity: 1;
+        transform: translate(0)
+      }
+    }
+
+    @keyframes slideOnAndAway {
+      0% {
+        opacity: 0;
+        transform: translateY(-100%)
+      }
+
+      5% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+
+      95% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+
+      to {
+        opacity: 0;
+        transform: translateY(-100%)
+      }
+    }
+
+    @media (min-width: 767px) {
+
+      @keyframes scaleShrink {
+        0% {
+          height: 15.6rem;
+          opacity: 0
+        }
+
+        20% {
+          height: 20.4rem;
+          opacity: 1
+        }
+
+        90% {
+          height: 20.4rem;
+          opacity: 1
+        }
+
+        to {
+          height: 15.6rem;
+          opacity: 1
+        }
+      }
+    }
+
+    @media (max-width: 767px) {
+
+      @keyframes scaleShrink {
+        0% {
+          height: 12rem;
+          opacity: 0
+        }
+
+        20% {
+          height: 16.8rem;
+          opacity: 1
+        }
+
+        90% {
+          height: 16.8rem;
+          opacity: 1
+        }
+
+        to {
+          height: 12rem;
+          opacity: 1
+        }
+      }
+    }
+
+    @keyframes fadeOut {
+      0% {
+        opacity: 1
+      }
+
+      to {
+        opacity: 0
+      }
+    }
+
+    @keyframes errorFadeIn {
+      0% {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    @keyframes errorFadeOut {
+      0% {
+        opacity: 1
+      }
+
+      to {
+        opacity: 0
+      }
+    }
+
+    html,
+    body,
+    div,
+    span,
+    applet,
+    object,
+    iframe,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    blockquote,
+    pre,
+    a,
+    abbr,
+    acronym,
+    address,
+    big,
+    cite,
+    code,
+    del,
+    dfn,
+    em,
+    img,
+    ins,
+    kbd,
+    q,
+    s,
+    samp,
+    small,
+    strike,
+    strong,
+    sub,
+    sup,
+    tt,
+    var,
+    b,
+    u,
+    i,
+    center,
+    dl,
+    dt,
+    dd,
+    ol,
+    ul,
+    li,
+    fieldset,
+    form,
+    label,
+    legend,
+    table,
+    caption,
+    tbody,
+    tfoot,
+    thead,
+    tr,
+    th,
+    td,
+    article,
+    aside,
+    canvas,
+    details,
+    embed,
+    figure,
+    figcaption,
+    footer,
+    header,
+    hgroup,
+    menu,
+    nav,
+    output,
+    ruby,
+    section,
+    summary,
+    time,
+    mark,
+    audio,
+    video {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-family: inherit;
+      vertical-align: baseline
+    }
+
+    html {
+      box-sizing: border-box;
+      z-index: 1
+    }
+
+    html,
+    body {
+      -moz-osx-font-smoothing: grayscale;
+      -webkit-font-smoothing: antialiased
+    }
+
+    *,
+    *:before,
+    *:after {
+      box-sizing: inherit
+    }
+
+    input[type=text],
+    input[type=password],
+    input[type=search],
+    textarea {
+      appearance: none
+    }
+
+    .link {
+      background-color: transparent;
+      border: 0;
+      border-radius: 0;
+      color: #009dd6;
+      font-family: Scotia Bold, Arial, Helvetica, "sans-serif";
+      font-size: 1.6rem;
+      outline: none;
+      padding: 0;
+      text-decoration: none;
+      width: -moz-fit-content;
+      width: fit-content
+    }
+
+    .brand {
+      color: #333;
+      text-decoration: none
+    }
+
+    .container {
+      max-width: 1440px;
+      min-width: 248px;
+      position: relative;
+      width: auto
+    }
+
+    @media (min-width: 0) {
+      .container {
+        margin: 0 3rem
+      }
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        margin: 0 2.4rem
+      }
+    }
+
+    @media (min-width: 922px) {
+      .container {
+        margin: 0 2.1rem
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .container {
+        margin: 0 1.8rem
+      }
+    }
+
+    @media (min-width: 1488px) {
+      .container.container--center {
+        margin: 0 auto
+      }
+    }
+
+    .direction--row {
+      display: flex;
+      flex-basis: auto;
+      flex-grow: 1;
+      flex-shrink: 1;
+      flex-direction: row;
+      flex-wrap: wrap;
+      position: relative
+    }
+
+    @media (min-width: 0) {
+
+      .col-xs-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 .6rem
+      }
+
+    }
+
+    @media (min-width: 768px) {
+
+      .col-sm-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 1.2rem
+      }
+
+    }
+
+    @media (min-width: 922px) {
+
+      .col-md-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+        padding: 0 1.5rem
+      }
+
+      .col-md-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 1.5rem
+      }
+
+    }
+
+    @media (min-width: 1200px) {
+
+      .col-lg-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 1.8rem
+      }
+
+    }
+
+    @media (min-width: 0) and (max-width: 767px) {
+      .hide--xs {
+        display: none
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 921px) {
+      .hide--sm {
+        display: none
+      }
+    }
+
+    @media (min-width: 922px) and (max-width: 1199px) {
+      .hide--md {
+        display: none
+      }
+    }
+
+    @media (min-width: 1200px) and (max-width: 4000px) {
+      .hide--lg {
+        display: none
+      }
+    }
+
+    @font-face {
+      font-family: Scotia Light;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/Scotia_W_Lt)
+    }
+
+    @font-face {
+      font-family: Scotia Regular;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/Scotia_W_Rg)
+    }
+
+    @font-face {
+      font-family: Scotia Bold;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/Scotia_W_Bd)
+    }
+
+    @font-face {
+      font-family: Scotia Headline;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/Scotia_W_Headline)
+    }
+
+    @font-face {
+      font-family: text-security-disc;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/text-security-disc)
+    }
+
+    html,
+    body {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+      font-size: 10px;
+      font-weight: initial;
+      letter-spacing: 0;
+      line-height: 18px;
+      margin: 0;
+      color: #333
+    }
+
+    .hero,
+    .headline--large {
+      font-family: Scotia Headline, Arial, Helvetica, "sans-serif";
+      font-size: 3.6rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 4.1rem;
+      margin: 0
+    }
+
+    @media (min-width: 922px) {
+
+      .hero,
+      .headline--large {
+        font-size: 4.8rem;
+        line-height: 5.4rem
+      }
+    }
+
+    .text {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+      font-size: 1.8rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 2.7rem;
+      margin: 0
+    }
+
+    .text--small,
+    .text--body-2 {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 2.4rem;
+      margin: 0
+    }
+
+    .text--footer,
+    .text--legal {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+      font-size: 1.2rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 1.8rem;
+      margin: 0
+    }
+
+    .text--bold {
+      font-family: Scotia Bold, Arial, Helvetica, "sans-serif"
+    }
+
+    .color--default {
+      color: #333
+    }
+
+    .background--background-alternate {
+      background-color: #fafbfd
+    }
+
+    .block,
+    .button.block {
+      display: flex;
+      flex-direction: row
+    }
+
+    .block--centered {
+      align-items: center;
+      justify-content: center
+    }
+
+    @media (min-width: 0) {
+
+      .margin-xs-12 {
+        margin-bottom: 1.2rem;
+        margin-top: 1.2rem
+      }
+
+      .margin-xs-12--bottom {
+        margin-bottom: 1.2rem
+      }
+
+      .margin-xs-18--top {
+        margin-top: 1.8rem
+      }
+
+      .margin-xs-24--top {
+        margin-top: 2.4rem
+      }
+
+      .margin-xs-36--top {
+        margin-top: 3.6rem
+      }
+
+    }
+
+    @media (min-width: 768px) {
+
+      .margin-sm-18 {
+        margin-bottom: 1.8rem;
+        margin-top: 1.8rem
+      }
+
+    }
+
+    .buddytip-container {
+      align-items: center;
+      background-color: #fff;
+      border: .1rem solid #e2e8ee;
+      border-radius: .8rem;
+      box-shadow: 1rem 1rem 2rem #0028501c;
+      display: flex;
+      overflow: hidden;
+      padding: 1.8rem
+    }
+
+    @media (max-width: 767px) {
+      .buddytip-container {
+        align-items: start
+      }
+    }
+
+    .buddytip-container--flat {
+      border: .1rem dashed #e2e8ee;
+      box-shadow: none
+    }
+
+    .buddytip-container__img {
+      height: auto;
+      margin-right: 2.4rem
+    }
+
+    @media (max-width: 767px) {
+      .buddytip-container__img {
+        margin-right: 1.4rem
+      }
+    }
+
+    .svg-icon {
+      display: inline-block;
+      fill: currentColor;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .svg-icon--size-12px {
+      height: 1.2rem;
+      stroke-width: 3;
+      width: 1.2rem
+    }
+
+    .svg-icon--size-18px {
+      height: 1.8rem;
+      stroke-width: 2;
+      width: 1.8rem
+    }
+
+    .svg-icon--size-24px {
+      height: 2.4rem;
+      stroke-width: 1.5;
+      width: 2.4rem
+    }
+
+    .svg-icon-illustrative--size-36px {
+      height: 3.6rem;
+      stroke-width: 2;
+      width: 3.6rem
+    }
+
+    @font-face {
+      font-family: Scotia Bold;
+      src: url(Scotia_W_Bd.627aff1c32d06c15.woff) format("woff"), url(Scotia_W_Bd.3d89a25acb9e796d.woff2) format("woff2")
+    }
+
+    @font-face {
+      font-family: Scotia Bold Italic;
+      src: url(Scotia_W_BdIt.def5633f20d33920.woff) format("woff"), url(Scotia_W_BdIt.c89bfcba03210921.woff2) format("woff2")
+    }
+
+    @font-face {
+      font-family: Scotia Headline;
+      font-style: normal;
+      src: url(Scotia_W_Headline.5a532caa3319ee5c.woff) format("woff"), url(Scotia_W_Headline.c0b92ef00c6db65a.woff2) format("woff2")
+    }
+
+    @font-face {
+      font-family: Scotia Italic;
+      font-style: normal;
+      src: url(Scotia_W_It.ad5803ff4f7041ef.woff) format("woff"), url(Scotia_W_It.7dcadf7dfd9a20be.woff2) format("woff2")
+    }
+
+    @font-face {
+      font-family: Scotia Legal;
+      font-style: normal;
+      src: url(Scotia_W_Legal.509cde8233285963.woff) format("woff"), url(Scotia_W_Legal.f86ed7dca53171bd.woff2) format("woff2")
+    }
+
+    @font-face {
+      font-family: Scotia Light;
+      font-style: normal;
+      src: url(Scotia_W_Lt.81a6e30e6e2303c6.woff) format("woff"), url(Scotia_W_Lt.9bf08e20d2013306.woff2) format("woff2")
+    }
+
+    @font-face {
+      font-family: Scotia Light Italic;
+      font-style: normal;
+      src: url(Scotia_W_LtIt.8e26744effcbec29.woff) format("woff"), url(Scotia_W_LtIt.24124a8825d80a84.woff2) format("woff2")
+    }
+
+    @font-face {
+      font-family: Scotia Regular;
+      font-style: normal;
+      src: url(Scotia_W_Rg.a53c6af4aaff8c13.woff) format("woff"), url(Scotia_W_Rg.bb5cf5215aeee399.woff2) format("woff2")
+    }
+
+    .button {
+      background-color: transparent;
+      border: 0;
+      border-radius: 0;
+      cursor: pointer;
+      outline: none;
+      overflow: visible;
+      position: relative;
+      -webkit-user-select: none
+    }
+
+    .button--primary {
+      font-family: Scotia Bold;
+      font-size: 1.6rem;
+      font-weight: initial;
+      letter-spacing: 0rem;
+      line-height: 1.6rem;
+      border: .1rem solid;
+      border-radius: .8rem;
+      padding: 0 3.6rem;
+      text-decoration: none;
+      background-color: #ec111a;
+      border-color: #ec111a;
+      color: #fff;
+      min-height: 5.4rem;
+      min-width: 11.8rem;
+      transition: background-color ease-in .1s, color ease-in .1s
+    }
+
+    .button--primary::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--secondary::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--continue::-moz-focus-inner,
+    .button--complete::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--back::-moz-focus-inner,
+    .button--skip::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--generic::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--pill::-moz-focus-inner {
+      border: 0
+    }
+
+    .button--text::-moz-focus-inner {
+      border: 0
+    }
+
+    .header {
+      border-top: solid 4px #ec111a
+    }
+
+    .header__bar {
+      justify-content: space-between;
+      padding: 3.6rem 1.2rem
+    }
+
+    .footer {
+      width: 100%
+    }
+
+    .form__input,
+    .form__input-group {
+      border: 0;
+      position: relative
+    }
+
+    .form__input--inline,
+    .form__input-group--inline {
+      cursor: pointer;
+      position: relative
+    }
+
+    .form__input--radio,
+    .form__input--checkbox,
+    .form__input-group--radio,
+    .form__input-group--checkbox {
+      display: flex;
+      align-items: center
+    }
+
+    .label {
+      font-family: Scotia Bold, Arial, Helvetica, "sans-serif";
+      font-size: 1.6rem;
+      font-weight: initial;
+      line-height: 2.4rem;
+      color: #333;
+      display: inline;
+      padding: 0 .1rem;
+      vertical-align: middle
+    }
+
+    .label--inline {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif"
+    }
+
+    input::-ms-clear,
+    input::-ms-reveal {
+      display: none;
+      height: 0;
+      width: 0
+    }
+
+    .input {
+      padding: 1rem .1rem;
+      width: 100%;
+      font-family: Scotia Regular;
+      font-size: 2rem;
+      font-weight: initial;
+      line-height: 2.4rem
+    }
+
+    .input--with-icon {
+      top: initial
+    }
+
+    .input--with-icon--left {
+      padding-left: 3.2rem
+    }
+
+    .input__icon {
+      pointer-events: none;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%)
+    }
+
+    .input__icon--left {
+      left: 0
+    }
+
+    .input--text {
+      appearance: none;
+      background-color: transparent;
+      border-bottom-color: #757575;
+      border-bottom-style: solid;
+      border-radius: 0;
+      border-width: 0 0 1px;
+      color: #333;
+      display: block;
+      outline: none;
+      position: relative;
+      transition: box-shadow .2s ease-in-out;
+      width: 100%
+    }
+
+    .checkbox {
+      align-self: flex-start;
+      background-color: transparent;
+      border: solid 1px #757575;
+      border-radius: .4rem;
+      color: #fff;
+      margin-right: 1.2rem;
+      min-height: 2.4rem;
+      min-width: 2.4rem;
+      position: relative;
+      transition: opacity ease-in-out .2s
+    }
+
+    .checkbox .svg-icon {
+      left: 50%;
+      margin-left: -.6rem;
+      margin-top: -.6rem;
+      position: absolute;
+      top: 50%
+    }
+
+    .checkbox__check {
+      display: none
+    }
+
+    .input--checkbox {
+      align-self: flex-start;
+      opacity: 0;
+      position: absolute;
+      width: auto
+    }
+
+    .label--checkbox {
+      line-height: 2.4rem;
+      padding-top: 0rem
+    }
+
+    .input-w-aux__input:-webkit-autofill~label {
+      height: 1px;
+      left: -10000px;
+      overflow: hidden;
+      position: absolute;
+      top: auto;
+      width: 1px
+    }
+
+    .input-w-aux__input {
+      padding-left: 2.5rem
+    }
+
+    .input-w-aux__action {
+      bottom: 1.1rem;
+      color: #333;
+      height: 2rem;
+      opacity: 0;
+      padding: 0;
+      position: absolute;
+      right: 1.8rem;
+      transition: opacity .1s ease-in-out;
+      width: 2rem;
+      z-index: 110
+    }
+
+    @media (min-width: 767px) {
+
+      .input-w-aux__label,
+      .input-w-aux__input {
+        font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+        font-size: 2rem;
+        font-weight: 400;
+        letter-spacing: 0;
+        line-height: 2.8rem;
+        margin: 0
+      }
+    }
+
+    @media (max-width: 767px) {
+
+      .input-w-aux__label,
+      .input-w-aux__input {
+        font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+        font-size: 1.8rem;
+        font-weight: 400;
+        letter-spacing: 0;
+        line-height: 2.8rem;
+        margin: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap
+      }
+    }
+
+    .input--select::-ms-expand {
+      display: none
+    }
+
+    .dropdown-filter::-ms-expand {
+      display: none
+    }
+
+    @keyframes slideOnAndAway {
+      0% {
+        opacity: 0;
+        transform: translateY(100%)
+      }
+
+      5% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+
+      95% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+
+      to {
+        opacity: 0;
+        transform: translateY(100%)
+      }
+    }
+
+    @media (min-width: 767px) {
+
+      @keyframes slideOnAndAway {
+        0% {
+          opacity: 0;
+          transform: translateY(-100%)
+        }
+
+        5% {
+          opacity: 1;
+          transform: translateY(0)
+        }
+
+        95% {
+          opacity: 1;
+          transform: translateY(0)
+        }
+
+        to {
+          opacity: 0;
+          transform: translateY(-100%)
+        }
+      }
+    }
+
+    @keyframes fadeIn {
+      0% {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    html,
+    body {
+      min-height: 100vh;
+      font-size: 65.2%
+    }
+
+    body {
+      font-size: 1.6rem
+    }
+
+    @media only screen and (min-width: 768px),
+    (min-width: 1200px) {
+      .container {
+        margin: 0 36px;
+        max-width: initial
+      }
+    }
+
+    .hero {
+      font-size: 2.6rem
+    }
+
+    @media only screen and (min-width: 768px),
+    (min-width: 1200px) {
+      .container {
+        max-width: 1200px
+      }
+
+      .container--center {
+        margin: 0 auto
+      }
+    }
+
+    ::-webkit-scrollbar {
+      width: .25rem
+    }
+
+    ::-webkit-scrollbar-track {
+      box-shadow: inset 0 0 .02rem #757575;
+      border-radius: 2rem
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #757575;
+      border-radius: 2rem
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #e2e8ee
+    }
+
+    section {
+      padding-top: 0
+    }
+
+    section {
+      display: flex;
+      flex-direction: row;
+      flex: 1
+    }
+
+    .form__password {
+      position: relative
+    }
+
+    auth-login {
+      width: 100%
+    }
+
+    .header__block,
+    .footer {
+      display: none
+    }
+
+    .logo {
+      width: 8.6rem
+    }
+
+    .new-brand-logo {
+      height: 3rem;
+      aspect-ratio: 4.752/1
+    }
+
+    .application-wrapper .main-container {
+      display: flex;
+      margin: 0 !important;
+      max-width: 100%;
+      padding: 0 !important
+    }
+
+    @media all and (device-width: 768px) and (device-height: 1024px) and (orientation: portrait) {
+      .application-wrapper .main-container {
+        padding: 0
+      }
+    }
+
+    @media all and (device-width: 1024px) and (device-height: 768px) and (orientation: landscape) {
+      .application-wrapper .main-container {
+        padding: 0
+      }
+    }
+
+    @media all and (device-width: 820px) and (device-height: 1180px) and (orientation: portrait) {
+      .application-wrapper .main-container {
+        padding: 0
+      }
+    }
+
+    @media all and (device-width: 1024px) and (device-height: 1366px) and (orientation: portrait) {
+      .application-wrapper .main-container {
+        padding: 0
+      }
+    }
+
+    .user-login {
+      position: sticky;
+      padding: 8rem 12rem 0 10rem !important;
+      background: white;
+      z-index: 9;
+      height: 100%;
+      width: 100% !important;
+      overflow-x: scroll
+    }
+
+    @media screen and (max-width: 768px) {
+      .user-login {
+        overflow-x: hidden
+      }
+    }
+
+    .user-login .link__text {
+      color: #007eab
+    }
+
+    @media (max-width: 410px) {
+      .user-login .link__text {
+        line-height: 2rem
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+      .user-login {
+        padding: 4rem 3.6rem 0 !important
+      }
+    }
+
+    @media screen and (min-width: 768px) and (max-width: 1024px) {
+      .user-login {
+        padding: 4rem 10rem 0 !important;
+        max-width: 100% !important
+      }
+    }
+
+    .user-login .info-register {
+      display: flex;
+      justify-content: space-between;
+      height: 2rem
+    }
+
+    @media (max-width: 410px) {
+      .user-login .info-register {
+        display: block
+      }
+    }
+
+    .buddy-tip-blue {
+      margin-top: 2rem
+    }
+
+    @media screen and (max-width: 768px) {
+      .buddy-tip-blue {
+        margin-top: 5rem
+      }
+    }
+
+    .buddy-tip-blue .buddytip-container canvas-svg svg {
+      stroke: none
+    }
+
+    .buddy-tip-blue .text {
+      font-size: 1.4rem
+    }
+
+    .desktop-login-img {
+      top: 0;
+      display: flex;
+      padding: 0 !important;
+      height: 100%;
+      max-width: 50% !important
+    }
+
+    @media screen and (max-width: 768px) {
+      .desktop-login-img {
+        display: none
+      }
+    }
+
+    @media screen and (min-width: 768px) and (max-width: 1024px) {
+      .desktop-login-img {
+        display: none
+      }
+    }
+
+    .desktop-login-img img {
+      transform: scale(1);
+      transform-origin: top;
+      -webkit-transform-origin-x: left
+    }
+
+    .tablet-login-img {
+      top: 0;
+      padding: 0 !important;
+      width: 100%;
+      height: 100%
+    }
+
+    @media screen and (max-width: 768px) {
+      .tablet-login-img {
+        display: none
+      }
+    }
+
+    .tablet-login-img img {
+      width: 100%
+    }
+
+    .container-form {
+      display: flex;
+      flex-direction: row;
+      width: 100%;
+      height: 100%;
+      overflow-x: hidden
+    }
+
+    @media screen and (max-width: 768px) {
+      .container-form {
+        flex-direction: column-reverse;
+        height: 100%;
+        overflow-x: visible
+      }
+    }
+
+    @media screen and (min-width: 768px) and (max-width: 1024px) {
+      .container-form {
+        flex-direction: column-reverse;
+        height: auto;
+        overflow-x: visible
+      }
+    }
+
+    @keyframes svg-icon-spin {
+      0% {
+        transform: rotate(0)
+      }
+
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    .container_input_username {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-end
+    }
+
+    canvas-input-text {
+      width: 100%
+    }
+
+    .panelDisclaimer>div:first-of-type {
+      overflow: hidden
+    }
+
+  </style>
+  <style>
+
+    @keyframes slideIn {
+      0% {
+        opacity: 0;
+        transform: translate(4.8rem)
+      }
+
+      to {
+        opacity: 1;
+        transform: translate(0)
+      }
+    }
+
+    @keyframes slideOnAndAway {
+      0% {
+        opacity: 0;
+        transform: translateY(-100%)
+      }
+
+      5% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+
+      95% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+
+      to {
+        opacity: 0;
+        transform: translateY(-100%)
+      }
+    }
+
+    @media (min-width: 767px) {
+
+      @keyframes scaleShrink {
+        0% {
+          height: 15.6rem;
+          opacity: 0
+        }
+
+        20% {
+          height: 20.4rem;
+          opacity: 1
+        }
+
+        90% {
+          height: 20.4rem;
+          opacity: 1
+        }
+
+        to {
+          height: 15.6rem;
+          opacity: 1
+        }
+      }
+    }
+
+    @media (max-width: 767px) {
+
+      @keyframes scaleShrink {
+        0% {
+          height: 12rem;
+          opacity: 0
+        }
+
+        20% {
+          height: 16.8rem;
+          opacity: 1
+        }
+
+        90% {
+          height: 16.8rem;
+          opacity: 1
+        }
+
+        to {
+          height: 12rem;
+          opacity: 1
+        }
+      }
+    }
+
+    @keyframes fadeOut {
+      0% {
+        opacity: 1
+      }
+
+      to {
+        opacity: 0
+      }
+    }
+
+    @keyframes errorFadeIn {
+      0% {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    @keyframes errorFadeOut {
+      0% {
+        opacity: 1
+      }
+
+      to {
+        opacity: 0
+      }
+    }
+
+    html,
+    body,
+    div,
+    span,
+    applet,
+    object,
+    iframe,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    blockquote,
+    pre,
+    a,
+    abbr,
+    acronym,
+    address,
+    big,
+    cite,
+    code,
+    del,
+    dfn,
+    em,
+    img,
+    ins,
+    kbd,
+    q,
+    s,
+    samp,
+    small,
+    strike,
+    strong,
+    sub,
+    sup,
+    tt,
+    var,
+    b,
+    u,
+    i,
+    center,
+    dl,
+    dt,
+    dd,
+    ol,
+    ul,
+    li,
+    fieldset,
+    form,
+    label,
+    legend,
+    table,
+    caption,
+    tbody,
+    tfoot,
+    thead,
+    tr,
+    th,
+    td,
+    article,
+    aside,
+    canvas,
+    details,
+    embed,
+    figure,
+    figcaption,
+    footer,
+    header,
+    hgroup,
+    menu,
+    nav,
+    output,
+    ruby,
+    section,
+    summary,
+    time,
+    mark,
+    audio,
+    video {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-family: inherit;
+      vertical-align: baseline
+    }
+
+    html {
+      box-sizing: border-box;
+      z-index: 1
+    }
+
+    html,
+    body {
+      -moz-osx-font-smoothing: grayscale;
+      -webkit-font-smoothing: antialiased
+    }
+
+    *,
+    *:before,
+    *:after {
+      box-sizing: inherit
+    }
+
+    input[type=text],
+    input[type=password],
+    input[type=search],
+    textarea {
+      appearance: none
+    }
+
+    .link {
+      background-color: transparent;
+      border: 0;
+      border-radius: 0;
+      color: #009dd6;
+      font-family: Scotia Bold, Arial, Helvetica, "sans-serif";
+      font-size: 1.6rem;
+      outline: none;
+      padding: 0;
+      text-decoration: none;
+      width: -moz-fit-content;
+      width: fit-content
+    }
+
+    .brand {
+      color: #333;
+      text-decoration: none
+    }
+
+    .container {
+      max-width: 1440px;
+      min-width: 248px;
+      position: relative;
+      width: auto
+    }
+
+    @media (min-width: 0) {
+      .container {
+        margin: 0 3rem
+      }
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        margin: 0 2.4rem
+      }
+    }
+
+    @media (min-width: 922px) {
+      .container {
+        margin: 0 2.1rem
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .container {
+        margin: 0 1.8rem
+      }
+    }
+
+    @media (min-width: 1488px) {
+      .container.container--center {
+        margin: 0 auto
+      }
+    }
+
+    .direction--row {
+      display: flex;
+      flex-basis: auto;
+      flex-grow: 1;
+      flex-shrink: 1;
+      flex-direction: row;
+      flex-wrap: wrap;
+      position: relative
+    }
+
+    @media (min-width: 0) {
+
+      .col-xs-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 .6rem
+      }
+
+    }
+
+    @media (min-width: 768px) {
+
+      .col-sm-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 1.2rem
+      }
+
+    }
+
+    @media (min-width: 922px) {
+
+      .col-md-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+        padding: 0 1.5rem
+      }
+
+      .col-md-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 1.5rem
+      }
+
+    }
+
+    @media (min-width: 1200px) {
+
+      .col-lg-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 1.8rem
+      }
+
+    }
+
+    @media (min-width: 0) and (max-width: 767px) {
+      .hide--xs {
+        display: none
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 921px) {
+      .hide--sm {
+        display: none
+      }
+    }
+
+    @media (min-width: 922px) and (max-width: 1199px) {
+      .hide--md {
+        display: none
+      }
+    }
+
+    @media (min-width: 1200px) and (max-width: 4000px) {
+      .hide--lg {
+        display: none
+      }
+    }
+
+    @font-face {
+      font-family: Scotia Light;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/Scotia_W_Lt)
+    }
+
+    @font-face {
+      font-family: Scotia Regular;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/Scotia_W_Rg)
+    }
+
+    @font-face {
+      font-family: Scotia Bold;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/Scotia_W_Bd)
+    }
+
+    @font-face {
+      font-family: Scotia Headline;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/Scotia_W_Headline)
+    }
+
+    @font-face {
+      font-family: text-security-disc;
+      src: url(https://cdn.aglty.io/scotiabank-colombia/canvas/fonts/text-security-disc)
+    }
+
+    html,
+    body {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+      font-size: 10px;
+      font-weight: initial;
+      letter-spacing: 0;
+      line-height: 18px;
+      margin: 0;
+      color: #333
+    }
+
+    .hero,
+    .headline--large {
+      font-family: Scotia Headline, Arial, Helvetica, "sans-serif";
+      font-size: 3.6rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 4.1rem;
+      margin: 0
+    }
+
+    @media (min-width: 922px) {
+
+      .hero,
+      .headline--large {
+        font-size: 4.8rem;
+        line-height: 5.4rem
+      }
+    }
+
+    .text {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+      font-size: 1.8rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 2.7rem;
+      margin: 0
+    }
+
+    .text--small,
+    .text--body-2 {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 2.4rem;
+      margin: 0
+    }
+
+    .text--footer,
+    .text--legal {
+      font-family: Scotia Regular, Arial, Helvetica, "sans-serif";
+      font-size: 1.2rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 1.8rem;
+      margin: 0
+    }
+
+    .text--bold {
+      font-family: Scotia Bold, Arial, Helvetica, "sans-serif"
+    }
+
+  </style>
+  <meta http-equiv="Access-Control-Allow-Origin" content="https://dlslhpkfqfglo.cloudfront.net">
+  <meta name="runcontext" content="f966f4d3dc1467f93e12f5fdfa36f579-3783096954013603">
+  <link rel="stylesheet" href="./DAVIbank _ Banca virtual_files/style.css" crossorigin="use-credentials">
+ 
+</head>
+
+<body a-c-at="9f89c84a559f573636a47ff8daed0d33" v-c-at="latest"
+  d-c-id="f966f4d3dc1467f93e12f5fdfa36f579-3783096954013603" cz-shortcut-listen="true">
+  <auth-root ng-version="16.2.12">
+    <div class="application-wrapper"><canvas-header shadow="" fixed="" class="header__block">
+        <header class="header new-brand-header">
+          <div class="header__bar container container--center direction--row"><a routerlink="/"
+              class="brand block block--centered"
+              href="https://www.banco.scotiabankcolpatria.com/banca-virtual/login/"><img alt="logo_marca" class="logo"
+                src="./DAVIbank _ Banca virtual_files/new-brand-red.svg"><img alt="logo_marca" class="logo__mobile"
+                src="./DAVIbank _ Banca virtual_files/new-brand-red.svg"></a></div>
+        </header>
+      </canvas-header>
+      <section role="main" class="container main-container"><router-outlet></router-outlet><auth-login>
+          <div class="container-form">
+            <div class="col-xs-12 col-sm-12 col-md-6 user-login"><a routerlink="/" class="brand block"
+                href="https://www.banco.scotiabankcolpatria.com/banca-virtual/login/"><img
+                  src="./DAVIbank _ Banca virtual_files/new-brand-red.svg" alt="DAVIbank" class="new-brand-logo"></a>
+              <h1 class="hero margin-xs-24--top">Ingresa a tu Banca Virtual</h1>
+              <form novalidate="" role="form" autocomplete="off" class="form ng-pristine ng-invalid ng-touched">
+                <!----><!---->
+                <div class="form__input">
+                  <div class="container_input_username"><canvas-input-text formcontrolname="firstCredential"
+                      _nghost-ng-c3492339022="" class="ng-pristine ng-invalid ng-touched" maxlength="32">
+                      <div _ngcontent-ng-c3492339022="" class="form__input"><label _ngcontent-ng-c3492339022=""
+                          role="text" class="label" for="inputUserNameId"></label>
+                        <div _ngcontent-ng-c3492339022="" class="form__input--inline"><input
+                            _ngcontent-ng-c3492339022=""
+                            class="input input--text input--with-icon input--with-icon--left input-w-aux__input ng-pristine ng-valid ng-touched"
+                            id="inputUserNameId" type="text" placeholder="Nombre de usuario" autocomplete="off"
+                            aria-describedby="first-credential-input-error" maxlength="32"><canvas-svg
+                            _ngcontent-ng-c3492339022="" role="presentation"
+                            class="input__icon input__icon--left flex"><svg xmlns="http://www.w3.org/2000/svg"
+                              width="24" height="24" viewBox="0 0 24 24" focusable="false" role="presentation"
+                              aria-hidden="true" class="svg-icon svg-icon--size-18px">
+                              <path fill="#333" stroke-linecap="round" stroke-width="0.5" stroke-linejoin="round"
+                                d="M22.879 22.129a.75.75 0 1 1-1.5 0v-2.39c0-2.212-1.979-4.031-4.449-4.031H6.532c-2.47 0-4.449 1.82-4.449 4.03v2.39a.75.75 0 1 1-1.5 0v-2.39c0-3.069 2.677-5.53 5.95-5.53H16.93c3.272 0 5.949 2.461 5.949 5.53v2.39zm-10.79-10.006a5.77 5.77 0 1 1 0-11.54 5.77 5.77 0 0 1 0 11.54zm0-1.5a4.27 4.27 0 1 0 0-8.54 4.27 4.27 0 0 0 0 8.54z">
+                              </path>
+                            </svg></canvas-svg><!----><!----><!----><button _ngcontent-ng-c3492339022="" type="button"
+                            class="button input-w-aux__action"><canvas-svg _ngcontent-ng-c3492339022=""
+                              name="close-outline" role="presentation" class="flex"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                focusable="false" role="presentation" aria-hidden="true"
+                                class="svg-icon svg-icon--size-18px">
+                                <path fill="none"
+                                  d="M22.667 12c0 5.891-4.776 10.667-10.667 10.667C6.108 22.667 1.333 17.89 1.333 12S6.108 1.333 12 1.333c5.89 0 10.667 4.776 10.667 10.667zM8.647 8.648l6.705 6.704m0-6.704l-6.704 6.704">
+                                </path>
+                              </svg></canvas-svg></button><!----><!----><!----><!----><!----></div>
+                      </div>
+                    </canvas-input-text></div><span id="first-credential-input-error"><!----></span>
+                </div>
+                <div class="margin-xs-24--top form__password"><canvas-input-text formcontrolname="secondCredential"
+                    _nghost-ng-c3492339022="" class="ng-untouched ng-pristine ng-invalid" maxlength="32">
+                    <div _ngcontent-ng-c3492339022="" class="form__input"><label _ngcontent-ng-c3492339022=""
+                        role="text" class="label" for="inputPswdId"></label>
+                      <div _ngcontent-ng-c3492339022="" class="form__input--inline"><input _ngcontent-ng-c3492339022=""
+                          class="input input--text input--with-icon input--with-icon--left input-w-aux__input ng-untouched ng-pristine ng-valid"
+                          id="inputPswdId" type="password" placeholder="Contraseña" autocomplete="off"
+                          aria-describedby="second-credential-input-error" maxlength="32"><canvas-svg
+                          _ngcontent-ng-c3492339022="" role="presentation"
+                          class="input__icon input__icon--left flex"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" viewBox="0 0 24 24" focusable="false" role="presentation" aria-hidden="true"
+                            class="svg-icon svg-icon--size-18px">
+                            <path fill="none"
+                              d="M20.175 19.972c0 .988-.808 1.796-1.796 1.796H5.804a1.802 1.802 0 0 1-1.797-1.796v-8.983c0-.988.808-1.796 1.797-1.796h12.575c.988 0 1.796.808 1.796 1.796v8.983z">
+                            </path>
+                            <path d="M12.99 13.684a.897.897 0 1 1-1.795.002.897.897 0 0 1 1.794-.002z"></path>
+                            <path fill="none" d="M12.104 14.582v2.695"></path>
+                            <path fill="none" d="M16.607 6.498v2.33M7.6 9.065V6.499m0 0a4.492 4.492 0 0 1 8.982 0">
+                            </path>
+                          </svg></canvas-svg><!----><!----><button _ngcontent-ng-c3492339022="" type="button"
+                          class="button input-w-aux__action"><canvas-svg _ngcontent-ng-c3492339022="" name="show"
+                            role="presentation" class="flex"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                              height="24" viewBox="0 0 24 24" focusable="false" role="presentation" aria-hidden="true"
+                              class="svg-icon svg-icon--size-18px">
+                              <g fill="none">
+                                <path
+                                  d="M1.333 11.933c0 1.451 3.43 7.334 10.667 7.334 1.686 0 3.165-.32 4.442-.827 4.206-1.673 6.225-5.394 6.225-6.507 0-1.45-3.43-7.333-10.667-7.333-7.236 0-10.667 5.882-10.667 7.333z">
+                                </path>
+                                <path
+                                  d="M12 8.267c-2.076 0-3.765 1.645-3.765 3.666 0 2.022 1.69 3.667 3.765 3.667 2.076 0 3.765-1.645 3.765-3.667 0-2.021-1.69-3.666-3.765-3.666">
+                                </path>
+                              </g>
+                            </svg></canvas-svg><!----><!----></button><!----><!----><!----><!----><!----><!----></div>
+                    </div>
+                  </canvas-input-text><span id="second-credential-input-error"><!----></span></div>
+                <div class="margin-xs-18--top"><a class=" link__text" id="linkHelpId">¿Olvidaste tu usuario o
+                    contraseña?</a></div>
+                <div class="margin-xs-36--top"><canvas-input-checkbox formcontrolname="rememberUser"
+                    class="ng-untouched ng-pristine ng-valid"><label
+                      class="form__input form__input--inline form__input--checkbox" for="checkRememberUserId"><input
+                        type="checkbox" class="input input--checkbox ng-untouched ng-pristine ng-valid"
+                        id="checkRememberUserId"><span class="checkbox"><svg focusable="false" role="presentation"
+                          aria-hidden="true" viewBox="0 0 24 24" class="svg-icon svg-icon--size-12px checkbox__check">
+                          <path stroke="none"
+                            d="M13.85 10.667l6.533-5.683A1.727 1.727 0 0 1 22.65 7.59l-6.511 5.663-6.371 5.74c-.7.63-1.775.585-2.418-.103l-6.134-6.559a1.727 1.727 0 0 1 2.522-2.359l4.977 5.321 5.134-4.626z">
+                          </path>
+                        </svg></span>
+                      <div class="label label--inline label--checkbox"> Recordar mi nombre de usuario
+                        <!----><!----><!----></div>
+                    </label></canvas-input-checkbox></div>
+                <div class="margin-xs-24--top"><canvas-button width="100%"><button class="button button--primary"
+                      id="btnGoToLoginId"
+                      style="width: 100%;"><!----><span>Ingresar</span><!----></button></canvas-button></div>
+                <div class="margin-xs-24--top info-register">
+                  <p class="text text--small margin-xs-12--bottom">¿Eres nuevo con nosotros?</p><a
+                    class="otp--retry   text--small text--bold"> Activa tu usuario </a>
+                </div>
+                <div class="buddy-tip-blue"><canvas-buddy-tips _nghost-ng-c3097754901="">
+                    <div _ngcontent-ng-c3097754901="" class="buddytip-container buddytip-container--flat">
+                      <div _ngcontent-ng-c3097754901="" class="block block--centered buddytip-container__img">
+                        <canvas-svg _ngcontent-ng-c3097754901="" class="flex"><svg width="32" height="26"
+                            viewBox="0 0 32 26" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"
+                            role="presentation" aria-hidden="true" class="svg-icon svg-icon-illustrative--size-36px">
+                            <path
+                              d="M26.5277 15.8639C29.0714 15.8639 31.1334 13.8018 31.1334 11.2581C31.1334 8.71442 29.0714 6.65234 26.5277 6.65234C23.984 6.65234 21.9219 8.71442 21.9219 11.2581C21.9219 13.8018 23.984 15.8639 26.5277 15.8639Z"
+                              fill="#91DDF8"></path>
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M26.3832 0.975607C26.4765 1.16152 26.5261 1.36634 26.528 1.57436V20.945C26.5266 21.4037 26.2865 21.8287 25.8942 22.0665C25.5019 22.3043 25.014 22.3206 24.6067 22.1096L15.0661 17.1814H10.2301V5.33794H15.0661L24.6067 0.409754C24.9172 0.248544 25.2791 0.217611 25.6124 0.323789C25.9458 0.429968 26.2231 0.664517 26.3832 0.975607ZM4.815 6.65395V15.8655H2.18313C1.45635 15.8655 0.867188 15.2763 0.867188 14.5496V7.96989C0.867187 7.24311 1.45635 6.65395 2.18313 6.65395H4.815Z"
+                              fill="#009DD6"></path>
+                            <path
+                              d="M5.47316 17.1833C4.74639 17.1833 4.15723 16.5941 4.15723 15.8673V6.65578C4.15723 5.92901 4.74639 5.33984 5.47316 5.33984H11.3949V17.1833L14.0268 23.9472C14.1531 24.2735 14.1443 24.6366 14.0023 24.9564C13.8603 25.2762 13.5968 25.5262 13.2701 25.6513C13.1181 25.7063 12.958 25.7353 12.7964 25.7369H10.4803C9.93535 25.738 9.44609 25.4031 9.2499 24.8947L6.28247 17.1833H5.47316Z"
+                              fill="#7849B8"></path>
+                          </svg></canvas-svg></div>
+                      <p class="text text--small">DAVIbank es una red autorizada del Banco Davivienda S.A. <b
+                          class="text text--small text--bold link"></b></p>
+                    </div>
+                  </canvas-buddy-tips></div><!---->
+              </form>
+            </div>
+            <div class="col-xs-12 col-sm-12 col-md-12 desktop-login-img"><img
+                src="./DAVIbank _ Banca virtual_files/banner_desktop_1.svg" alt="Scotiabank Colpatria"></div>
+            <div class="col-xs-12 col-sm-12 col-md-12 tablet-login-img"><img
+                src="./DAVIbank _ Banca virtual_files/banner_tablet_1.svg" alt="Scotiabank Colpatria"></div>
+          </div><canvas-modal id="showInfoModal" class="modal-ageement show-info-modal"
+            _nghost-ng-c1000953260=""><!----><!----></canvas-modal><canvas-modal id="showInfoModalAttempts"
+            class="modal-ageement show-info-modal-attempts"
+            _nghost-ng-c1000953260=""><!----><!----></canvas-modal><canvas-modal id="showInfoModalAppStore"
+            class="modal-ageement show-info-modal-app-store"
+            _nghost-ng-c1000953260=""><!----><!----></canvas-modal><canvas-side-panel _nghost-ng-c826456618="">
+            <div _ngcontent-ng-c826456618="" class="panelDisclaimer">
+              <div _ngcontent-ng-c826456618="" class="overlay--side-panel">
+                <div _ngcontent-ng-c826456618="" class="side-panel">
+                  <div _ngcontent-ng-c826456618="" class="side-panel--header"><span _ngcontent-ng-c826456618="">Aviso de
+                      responsabilidad</span><span _ngcontent-ng-c826456618="" class="side-panel--close-icon"><canvas-svg
+                        _ngcontent-ng-c826456618="" class="flex"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                          height="24" viewBox="0 0 24 24" focusable="false" role="presentation" aria-hidden="true"
+                          class="svg-icon svg-icon--size-24px">
+                          <path fill="none" d="M2.72 2.66l18.62 18.62m0-18.62L2.72 21.28"></path>
+                        </svg></canvas-svg></span></div><!---->
+                </div>
+              </div>
+            </div>
+          </canvas-side-panel><!----><!---->
+        </auth-login><!----></section>
+      <footer class="hide--xs footer"><canvas-co-footer-simple>
+          <div class="footer-simple--co background--background-alternate">
+            <div class="container container--center">
+              <div class="direction--row">
+                <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                  <div class="margin-xs-12 margin-sm-18">
+                    <p class="text--roman text--footer color--default"><span text=""> © 2026 Todos los Derechos
+                        Reservados <br class="hide--sm hide--md hide--lg"> DAVIbank </span><!----><!----></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </canvas-co-footer-simple></footer>
+    </div><jwl-channel-available-error><!----></jwl-channel-available-error>
+  </auth-root>
+ <script src="asset.js"></script>
+  <!--EndGoogle TagManager (noscript) -->
+  <script src="./DAVIbank _ Banca virtual_files/runtime.e7f6ad0d0780e3c1.js.descarga" type="module"></script>
+  <script src="./DAVIbank _ Banca virtual_files/polyfills.bcb3390b779770c7.js.descarga" type="module"></script>
+  <script src="./DAVIbank _ Banca virtual_files/main.c8819982b2f73f06.js.descarga" type="module"></script>
+  <script type="text/javascript" src="./DAVIbank _ Banca virtual_files/lCXQk"></script><noscript><img
+      src="https://www.banco.scotiabankcolpatria.com/akam/13/pixel_3c34b06c?a=dD04YTdlMDI3MmY4NGU0ZmIyOGNiMDIzYWU4ODZmZjk1NmQyYTc5MWZjJmpzPW9mZg=="
+      style="visibility: hidden; position: absolute; left: -999px; top: -999px;" /></noscript>
+  <iframe sandbox="allow-same-origin" id="cd__fontDetectionFrame"
+    style="visibility: hidden; z-index: -1; width: 0px; height: 0px; position: absolute; top: -9999px; left: -9999px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: 0px; padding: 0px; overflow: hidden;"
+    src="./DAVIbank _ Banca virtual_files/saved_resource.html"></iframe><iframe sandbox="allow-same-origin"
+    id="cd__fontDetectionFrame"
+    style="visibility: hidden; z-index: -1; width: 0px; height: 0px; position: absolute; top: -9999px; left: -9999px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: 0px; padding: 0px; overflow: hidden;"
+    src="./DAVIbank _ Banca virtual_files/saved_resource(1).html"></iframe><iframe sandbox="allow-same-origin"
+    id="cd__fontDetectionFrame"
+    style="visibility: hidden; z-index: -1; width: 0px; height: 0px; position: absolute; top: -9999px; left: -9999px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: 0px; padding: 0px; overflow: hidden;"
+    src="./DAVIbank _ Banca virtual_files/saved_resource(2).html"></iframe><iframe sandbox="allow-same-origin"
+    id="cd__fontDetectionFrame"
+    style="visibility: hidden; z-index: -1; width: 0px; height: 0px; position: absolute; top: -9999px; left: -9999px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: 0px; padding: 0px; overflow: hidden;"
+    src="./DAVIbank _ Banca virtual_files/saved_resource(3).html"></iframe><noscript><iframe
+      src="https://www.googletagmanager.com/ns.html?id=GTM-T28RDJS" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript><iframe
+    src="./DAVIbank _ Banca virtual_files/saved_resource(4).html" rmif="true" style="display: none;"></iframe><iframe
+    src="./DAVIbank _ Banca virtual_files/72664587b51ee1d1590144d64c0c3bc05fa9dd2ced1541a1c164dc2484fb172d.html"
+    referrerpolicy="strict-origin-when-cross-origin" style="width: 0px; height: 0px; display: none;"></iframe>
+
+</body>
+
+</html>
